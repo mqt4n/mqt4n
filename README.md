@@ -29,7 +29,7 @@
 
 ## Contact
 
-<a href="https://www.linkedin.com/in/mqt4n/"><img src="https://api.iconify.design/skill-icons:linkedin.svg" width="30" height="30"/></a> <img src="./src/_blank.png" width="15" height="30">
-<a href="https://www.facebook.com/mqt4nn"><img src="https://api.iconify.design/logos:facebook.svg" width="30" height="30"/></a> <img src="./src/_blank.png" width="15" height="30">
-<a href="https://www.instagram.com/mqt4n/"><img src="https://api.iconify.design/skill-icons:instagram.svg" width="30" height="30"/></a> <img src="./src/_blank.png" width="15" height="30">
-<a href="https://www.youtube.com/channel/UClP3pHCZIYJlbtCEYrHIaYw?view_as=subscriber"><img src="https://api.iconify.design/logos:youtube-icon.svg" width="30" height="30"/></a> <img src="./src/_blank.png" width="15" height="30">
+<a href="https://www.linkedin.com/in/mqt4n/"><img src="https://api.iconify.design/skill-icons/linkedin.svg" width="30" height="30"/></a> <img src="./src/_blank.png" width="15" height="30">
+<a href="https://www.facebook.com/mqt4nn"><img src="https://api.iconify.design/logos/facebook.svg" width="30" height="30"/></a> <img src="./src/_blank.png" width="15" height="30">
+<a href="https://www.instagram.com/mqt4n/"><img src="https://api.iconify.design/skill-icons/instagram.svg" width="30" height="30"/></a> <img src="./src/_blank.png" width="15" height="30">
+<a href="https://www.youtube.com/channel/UClP3pHCZIYJlbtCEYrHIaYw?view_as=subscriber"><img src="https://api.iconify.design/logos/youtube-icon.svg" width="30" height="30"/></a> <img src="./src/_blank.png" width="15" height="30">
